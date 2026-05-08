@@ -1,0 +1,50 @@
+[*]
+[*] GTKWave Analyzer v3.3.100
+[*]
+
+[dumpfile] "spi_master.vcd"
+[savefile] "spi_master.gtkw"
+
+[timestart] 0
+
+[size] 1920 1080
+[pos] 0 0
+
+*-5.000000 500.000000 0.000000 0.000000 0.000000
+
+[sst_width] 250
+[signals_width] 220
+
+[sst_expanded] 1
+[sst_vpaned_height] 300
+
+@28
+spi_master_tb.clk
+spi_master_tb.rst_n
+spi_master_tb.start
+
+@28
+spi_master_tb.sclk
+spi_master_tb.cs_n
+
+@28
+spi_master_tb.mosi
+spi_master_tb.miso
+
+@28
+spi_master_tb.busy
+spi_master_tb.done
+
+@22
+spi_master_tb.dut.u_controller.state
+
+@25
+spi_master_tb.dut.u_shift_reg.bit_cnt
+
+@2025
+spi_master_tb.tx_data[7:0]
+
+@2025
+spi_master_tb.rx_data[7:0]
+
+[pattern_trace] 1

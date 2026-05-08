@@ -1,0 +1,16 @@
+# Simulation binaries
+spi_test
+spi_readme
+
+# VCD dumps
+*.vcd
+
+# GTKWave temp/session files
+*.fst
+*.sav
+
+# Icarus temp
+a.out
+
+# Logs
+*.log

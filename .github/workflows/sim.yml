@@ -1,0 +1,28 @@
+name: SPI Master Controller CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  simulate:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+
+    - name: Install Icarus Verilog
+      run: |
+        sudo apt update
+        sudo apt install -y iverilog gtkwave
+
+    - name: Compile RTL and Testbench
+      run: |
+        iverilog -o spi_test rtl/*.v tb/spi_master_tb.v
+
+    - name: Run Simulation
+      run: |
+        vvp spi_test
